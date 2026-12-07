@@ -1,8 +1,8 @@
-Results for [quarto.org](https://quarto.org) at commit [`bc315d8e5`](https://github.com/quarto-dev/quarto-web/tree/bc315d8e58289ba4ab077e9a4cfa8545146575cb), scanned November 30, 2026.
+Results for [quarto.org](https://quarto.org) at commit [`9616c072c`](https://github.com/quarto-dev/quarto-web/tree/9616c072cdd5e7f7a4cbdbacedf78466e81bdd39), scanned December 7, 2026.
 
 # axe site audit
 
-372 pages · 1410/1410 cells ok · axe-core 4.10.3 · Quarto 1.12.3 · generated 2026-11-30T17:59:41.229Z
+372 pages · 1410/1410 cells ok · axe-core 4.10.3 · Quarto 1.12.3 · generated 2026-12-07T18:03:47.973Z
 
 > **Partial scan** (`--exclude docs/get-started/*/index.html,docs/manuscripts/authoring/index.html`) — counts describe this subset, not the whole site. A one-page rescan proves an instance is gone, not that the finding is fixed on other pages.
 
@@ -147,29 +147,29 @@ Reference: <https://dequeuniversity.com/rules/axe/4.10/label?application=axeAPI>
 | docs/interactive/ojs/code-reuse.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `input[value="7"]` | `<input type="checkbox" value="7">` |
 | docs/interactive/ojs/code-reuse.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `input[value="8"]` | `<input type="checkbox" value="8">` |
 | docs/interactive/ojs/code-reuse.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `input[value="9"]` | `<input type="checkbox" value="9">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="477"]` | `<input type="checkbox" value="477">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="478"]` | `<input type="checkbox" value="478">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="479"]` | `<input type="checkbox" value="479">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="480"]` | `<input type="checkbox" value="480">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="481"]` | `<input type="checkbox" value="481">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="482"]` | `<input type="checkbox" value="482">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="483"]` | `<input type="checkbox" value="483">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="484"]` | `<input type="checkbox" value="484">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="485"]` | `<input type="checkbox" value="485">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="486"]` | `<input type="checkbox" value="486">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="487"]` | `<input type="checkbox" value="487">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="488"]` | `<input type="checkbox" value="488">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="489"]` | `<input type="checkbox" value="489">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="490"]` | `<input type="checkbox" value="490">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="491"]` | `<input type="checkbox" value="491">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="492"]` | `<input type="checkbox" value="492">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="493"]` | `<input type="checkbox" value="493">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="494"]` | `<input type="checkbox" value="494">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="495"]` | `<input type="checkbox" value="495">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="496"]` | `<input type="checkbox" value="496">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="497"]` | `<input type="checkbox" value="497">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="498"]` | `<input type="checkbox" value="498">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `input[value="499"]` | `<input type="checkbox" value="499">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="477"]` | `<input type="checkbox" value="477">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="478"]` | `<input type="checkbox" value="478">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="479"]` | `<input type="checkbox" value="479">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="480"]` | `<input type="checkbox" value="480">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="481"]` | `<input type="checkbox" value="481">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="482"]` | `<input type="checkbox" value="482">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="483"]` | `<input type="checkbox" value="483">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="484"]` | `<input type="checkbox" value="484">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="485"]` | `<input type="checkbox" value="485">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="486"]` | `<input type="checkbox" value="486">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="487"]` | `<input type="checkbox" value="487">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="488"]` | `<input type="checkbox" value="488">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="489"]` | `<input type="checkbox" value="489">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="490"]` | `<input type="checkbox" value="490">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="491"]` | `<input type="checkbox" value="491">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="492"]` | `<input type="checkbox" value="492">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="493"]` | `<input type="checkbox" value="493">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="494"]` | `<input type="checkbox" value="494">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="495"]` | `<input type="checkbox" value="495">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="496"]` | `<input type="checkbox" value="496">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="497"]` | `<input type="checkbox" value="497">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="498"]` | `<input type="checkbox" value="498">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `input[value="499"]` | `<input type="checkbox" value="499">` |
 | docs/interactive/ojs/examples/github.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `input[value="477"]` | `<input type="checkbox" value="477">` |
 | docs/interactive/ojs/examples/github.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `input[value="478"]` | `<input type="checkbox" value="478">` |
 | docs/interactive/ojs/examples/github.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `input[value="479"]` | `<input type="checkbox" value="479">` |
@@ -314,7 +314,7 @@ Reference: <https://dequeuniversity.com/rules/axe/4.10/label?application=axeAPI>
 | page | cells (width·mode) | selector | element |
 |---|---|---|---|
 | docs/interactive/ojs/code-reuse.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `th:nth-child(1) > input` | `<input type="checkbox">` |
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `th:nth-child(1) > input` | `<input type="checkbox">` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `th:nth-child(1) > input` | `<input type="checkbox">` |
 
 </details>
 
@@ -1803,7 +1803,7 @@ Reference: <https://dequeuniversity.com/rules/axe/4.10/landmark-no-duplicate-ban
 
 | page | cells (width·mode) | selector | element |
 |---|---|---|---|
-| docs/blog/posts/2026-05-07-new-blog-home/index.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `#quarto-header` | `<header id="quarto-header" class="headroom fixed-top quarto-banner headroom--top headroom--not-bottom">` |
+| docs/blog/posts/2026-05-07-new-blog-home/index.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `#quarto-header` | `<header id="quarto-header" class="headroom fixed-top quarto-banner">` |
 
 </details>
 
@@ -1820,7 +1820,7 @@ Reference: <https://dequeuniversity.com/rules/axe/4.10/landmark-unique?applicati
 
 | page | cells (width·mode) | selector | element |
 |---|---|---|---|
-| docs/blog/posts/2026-05-07-new-blog-home/index.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `#quarto-header` | `<header id="quarto-header" class="headroom fixed-top quarto-banner headroom--top headroom--not-bottom">` |
+| docs/blog/posts/2026-05-07-new-blog-home/index.html | 1440x900·dark, 1440x900·light, 320x568·dark, 320x568·light | `#quarto-header` | `<header id="quarto-header" class="headroom fixed-top quarto-banner">` |
 
 </details>
 
@@ -2083,7 +2083,7 @@ Reference: <https://dequeuniversity.com/rules/axe/4.10/empty-table-header?applic
 
 | page | cells (width·mode) | selector | element |
 |---|---|---|---|
-| docs/interactive/ojs/data-sources.html | 1440x900·dark, 320x568·dark, 320x568·light | `#oi-3a86ea-1 > table > thead > tr > th:nth-child(1)` | `<th><input type="checkbox"></th>` |
+| docs/interactive/ojs/data-sources.html | 320x568·dark, 320x568·light | `#oi-3a86ea-1 > table > thead > tr > th:nth-child(1)` | `<th><input type="checkbox"></th>` |
 
 </details>
 
